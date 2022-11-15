@@ -1,0 +1,4 @@
+1. Blooket. Blooket is a game like kahoot that you can play alone or with a friend in many different mini games to earn gold and by more blooks/profile pictures/characters
+2. abcya. abcya is a website that is meant for young kids in 6th grade or lower but there is still a little bit of entertaining content in there for us to use during class.
+3. math playground. math playground is a game like abcya but based around math but it also has some games you dont need math skills to play.
+4. scratch. scratch is a simple coding website like code.org or mitappinventor and it is fun to use because you can upload your projecs publicly so others can play or view them
